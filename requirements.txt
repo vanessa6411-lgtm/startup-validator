@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Startup Idea Validator Agent — minimal dependencies
 # Add more as you implement (e.g. openai, chromadb) in later weeks
 
@@ -8,3 +9,15 @@ pydantic
 # Testing (Week 2+)
 pytest
 httpx
+=======
+# Startup Idea Validator Agent — minimal dependencies
+# Add more as you implement (e.g. openai, chromadb) in later weeks
+
+fastapi
+uvicorn[standard]
+pydantic
+
+# Testing (Week 2+)
+pytest
+httpx
+>>>>>>> db5eaa448f764e3f778c62545b415350ae06c1e8
